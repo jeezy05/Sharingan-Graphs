@@ -5,10 +5,10 @@
   "is_latest": true,
   "node_type": "version",
   "stats": {
-    "total_nodes": 1077,
-    "total_edges": 2616,
-    "symbols": 966,
-    "guides": 109,
+    "total_nodes": 659,
+    "total_edges": 1353,
+    "symbols": 552,
+    "guides": 105,
     "configs": 0
   }
 }

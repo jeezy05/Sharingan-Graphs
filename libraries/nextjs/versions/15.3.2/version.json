@@ -1,0 +1,14 @@
+{
+  "id": "nextjs@15.3.2",
+  "library_id": "nextjs",
+  "semver": "15.3.2",
+  "is_latest": true,
+  "node_type": "version",
+  "stats": {
+    "total_nodes": 1271,
+    "total_edges": 3478,
+    "symbols": 971,
+    "guides": 298,
+    "configs": 0
+  }
+}
