@@ -1,0 +1,14 @@
+{
+  "id": "pydantic-ai@0.0.12",
+  "library_id": "pydantic-ai",
+  "semver": "0.0.12",
+  "is_latest": true,
+  "node_type": "version",
+  "stats": {
+    "total_nodes": 1077,
+    "total_edges": 2616,
+    "symbols": 966,
+    "guides": 109,
+    "configs": 0
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "docs/.overrides/partials/search.html": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926656+00:00",
+    "node_count": 0,
+    "sha256": "e77e5ed29b752c7d664a85443f583faa62b7e0f4ed6a079575744fd12cf9903b"
+  },
+  "docs/.partials/index-header.html": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926704+00:00",
+    "node_count": 0,
+    "sha256": "2ae35781504399391177dfd29b509bf581340d3e4626e102b432ea745549bb57"
+  },
+  "docs/AGENTS.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926731+00:00",
+    "node_count": 1,
+    "sha256": "8fcd702d0b28a67b860a7e97fce576ca9957eff1cc028b453a10b3e8768dcc12"
+  },
+  "docs/CLAUDE.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926742+00:00",
+    "node_count": 0,
+    "sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9"
+  },
+  "docs/a2a.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926763+00:00",
+    "node_count": 9,
+    "sha256": "fb1bdceb62e628d791d1216fd3d276442efe60b7ee27eef8ede77b9db3559f48"
+  },
+  "docs/agent-spec.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926790+00:00",
+    "node_count": 13,
+    "sha256": "4f8cd1ae8ff3425ad8c4ce1243e02208ff67dabd705872e896f9294154ed112c"
+  },
+  "docs/agent.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926873+00:00",
+    "node_count": 28,
+    "sha256": "f1ef782b0f4a88e01030a29bd7f9f8f2652abb67ef21eefa9946b7261d899844"
+  },
+  "docs/api/ag_ui.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926885+00:00",
+    "node_count": 0,
+    "sha256": "6baef9fb45fc000e8ede86058c2132ae1cfa9bc95ef8c5897254142ff8984263"
+  },
+  "docs/api/agent.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926896+00:00",
+    "node_count": 0,
+    "sha256": "2260097ca3c88ebd976855ea8b911bedcdb468dd40e0a343120c81f964a75653"
+  },
+  "docs/api/capabilities.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926907+00:00",
+    "node_count": 0,
+    "sha256": "b69aa3401777b3f1e9a71a072f85c5215cf04fc8ea243678ee79f12a9ff671d4"
+  },
+  "docs/api/common_tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926917+00:00",
+    "node_count": 0,
+    "sha256": "10df2b9f7dadd643a3d58b8e667d4695ccdbd80dd91a0dc09a05f829e366f2b0"
+  },
+  "docs/api/concurrency.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926930+00:00",
+    "node_count": 0,
+    "sha256": "5c3e156805462a4bfcfb919ae1a43dc2a9cecd11fcb479637160066ba860c228"
+  },
+  "docs/api/direct.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926940+00:00",
+    "node_count": 0,
+    "sha256": "a5d8044ce3e57d58981ff7fc3a21687d861237575279f38b49c608b3a0879664"
+  },
+  "docs/api/durable_exec.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926949+00:00",
+    "node_count": 0,
+    "sha256": "e79225fb9b22913eef11ac65adfa38f36bb93190c9b22c9d77e407cd48c772d1"
+  },
+  "docs/api/embeddings.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926960+00:00",
+    "node_count": 0,
+    "sha256": "f3bbffdd0fb5101c0341bd081df252db4e77e8df4c3ed098446138153fb24323"
+  },
+  "docs/api/exceptions.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926970+00:00",
+    "node_count": 0,
+    "sha256": "8b12980bf4f7ed353e845e709e5fa8a4e8922ba9012f9b682638d30a2c678ff7"
+  },
+  "docs/api/ext.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926980+00:00",
+    "node_count": 0,
+    "sha256": "ed2aa674251f851e63b8a12fba0d3490d8fbb35781b77ed70ce21114dfd37033"
+  },
+  "docs/api/fasta2a.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.926990+00:00",
+    "node_count": 0,
+    "sha256": "52d55e8579c68252a6977e582958cf3b915bc98989b358767a9f3660bf08f60d"
+  },
+  "docs/api/format_prompt.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927000+00:00",
+    "node_count": 0,
+    "sha256": "8bef39a3437d92487f90647adbe713769e3cf7268f8bca486ca8fdf52fab29c2"
+  },
+  "docs/api/function_signature.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927011+00:00",
+    "node_count": 0,
+    "sha256": "d7f39e5b1fd3274cbbdbf9b048520e449434fa4812d25dee20c1bc03d47f2540"
+  },
+  "docs/api/mcp.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927021+00:00",
+    "node_count": 0,
+    "sha256": "006f9f306a117eda211dc126f409bda8b7b4a83ad5fadbb5721153da06c17d1e"
+  },
+  "docs/api/messages.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927033+00:00",
+    "node_count": 1,
+    "sha256": "ac5e50215e49f66c69e49902f42738d3c9275683bcedc328e530f65322cd146d"
+  },
+  "docs/api/models/anthropic.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927043+00:00",
+    "node_count": 0,
+    "sha256": "a93e20cfeb3d598966356fe178afb6a1f9317223afd932da108d0b2a5bc32003"
+  },
+  "docs/api/models/base.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927054+00:00",
+    "node_count": 0,
+    "sha256": "84c786df092a266f85a8f581ee3fc6586b490ecc9cb698727d2f1e2f5c0bcace"
+  },
+  "docs/api/models/bedrock.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927064+00:00",
+    "node_count": 0,
+    "sha256": "285a993c975eb296773e0b337daf533deb23e892c4b839b5a26e208710717c67"
+  },
+  "docs/api/models/cerebras.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927074+00:00",
+    "node_count": 0,
+    "sha256": "739677814121a49dfe831c6db966ee541c098db642c2531ef57eaafce41c877e"
+  },
+  "docs/api/models/cohere.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927084+00:00",
+    "node_count": 0,
+    "sha256": "fa192fd69bb3c7a8c7597c61289041d56552153152d4df7dc01bb41714f345af"
+  },
+  "docs/api/models/fallback.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927094+00:00",
+    "node_count": 0,
+    "sha256": "85ce30b13294fef516387abfbcdf31d009d66ea1d129a0a8a63851289e1732f4"
+  },
+  "docs/api/models/function.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927107+00:00",
+    "node_count": 4,
+    "sha256": "b3dadfd6739b8e855d3469b0f5d424d2f3e05ad869dde76e251e897bf7d1c268"
+  },
+  "docs/api/models/google.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927118+00:00",
+    "node_count": 0,
+    "sha256": "5e6e05a937aa7ca9d9ce34d8247b7210824acbfd35d8f2ecdff7bf0f79ccd353"
+  },
+  "docs/api/models/groq.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927128+00:00",
+    "node_count": 0,
+    "sha256": "ea52504e58fc2d3b3d108551b6d6c843e6eb1906da1d79f025e52fecd629666c"
+  },
+  "docs/api/models/huggingface.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927139+00:00",
+    "node_count": 0,
+    "sha256": "0de0100ecdc9b67fec6469acf5265d666bf10f0d1793a9838383dbb8a401bbea"
+  },
+  "docs/api/models/instrumented.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927149+00:00",
+    "node_count": 0,
+    "sha256": "4f87f96b559f6853cedc1dc3e115d20d2bd4f596ac07094952ec22aa74bcb408"
+  },
+  "docs/api/models/mcp-sampling.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927159+00:00",
+    "node_count": 0,
+    "sha256": "2e102c68abca3b29cba8588ee7078029b7d960084659538d874f6b437da3fce0"
+  },
+  "docs/api/models/mistral.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927169+00:00",
+    "node_count": 0,
+    "sha256": "8b40182ebed28ff94339105e4c2e87ff64a74e4933402e890778208da885ecfc"
+  },
+  "docs/api/models/ollama.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927180+00:00",
+    "node_count": 0,
+    "sha256": "f703373e56f8f48741b98edd5b117176d9ff780035ab503a5672cd25345d06f2"
+  },
+  "docs/api/models/openai.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927191+00:00",
+    "node_count": 0,
+    "sha256": "31b8418386d33ed0717c42eb5814e42698da92024e7b3df72bb8dd20f297a610"
+  },
+  "docs/api/models/openrouter.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927201+00:00",
+    "node_count": 0,
+    "sha256": "d59c7302f0a0de8dfc4191cf545dada90792ef444d906943559d8abccafb3d9d"
+  },
+  "docs/api/models/outlines.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927212+00:00",
+    "node_count": 0,
+    "sha256": "d7f4f26337b99cdf12f6809789fca0d0c7408169b5f5166a4a2a45ea96610e91"
+  },
+  "docs/api/models/test.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927223+00:00",
+    "node_count": 2,
+    "sha256": "aa51c41062b4626914f78d45aceb0f717bc2cfb5afbb85892bbfd3696350a6f6"
+  },
+  "docs/api/models/wrapper.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927233+00:00",
+    "node_count": 0,
+    "sha256": "f2932204d380a1ada103aa107826f8328dce16ac0896c90c267562135e60c004"
+  },
+  "docs/api/models/xai.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927244+00:00",
+    "node_count": 0,
+    "sha256": "bcf0c681c57c5c136d14abb3074bae530ffd7e7da23499a664fde10211903162"
+  },
+  "docs/api/native_tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927255+00:00",
+    "node_count": 0,
+    "sha256": "78fd2477ac6d3a8bae7500b5ce0549ab2f0d0d708a2401dd3223995cb30cc7aa"
+  },
+  "docs/api/output.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927266+00:00",
+    "node_count": 0,
+    "sha256": "b5a4fda08c6277659b9fb93c39dab0c255fbeb531c66ca9a2978576ee2825825"
+  },
+  "docs/api/profiles.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927277+00:00",
+    "node_count": 0,
+    "sha256": "a8da9a38a8f296f24b2afa17065182bac3e5835059fdf9b8b1378b01c606de34"
+  },
+  "docs/api/providers.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927293+00:00",
+    "node_count": 29,
+    "sha256": "3676fc1ea9ae03a7fa2a49f5a56fb66a731f23f8f3c17737100ee0dd9e0ef29b"
+  },
+  "docs/api/pydantic_evals/dataset.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927304+00:00",
+    "node_count": 0,
+    "sha256": "52fc699ff4bb4a5345d1a38c283dcdfb90af43fe89ae03446102b015336128ae"
+  },
+  "docs/api/pydantic_evals/evaluators.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927315+00:00",
+    "node_count": 0,
+    "sha256": "84cb231db7b1080c550a478b679ea76cdd8c6b9c808668b8f31bc34030339819"
+  },
+  "docs/api/pydantic_evals/generation.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927325+00:00",
+    "node_count": 0,
+    "sha256": "236c4e6d5df3d4030dfe20de5ba707132202c5772431de1dcd5f29127ba349bf"
+  },
+  "docs/api/pydantic_evals/lifecycle.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927335+00:00",
+    "node_count": 0,
+    "sha256": "c511c904612ebae9818eec162a6c8bf4f88cbab339699eb965ec83825924fd3f"
+  },
+  "docs/api/pydantic_evals/online.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927345+00:00",
+    "node_count": 0,
+    "sha256": "31e75a0dfc909f1cb8efc532004b6eccba48bc1057f2d320259436881df87dc8"
+  },
+  "docs/api/pydantic_evals/online_capability.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927355+00:00",
+    "node_count": 0,
+    "sha256": "d4476c112b20e2233a0b43e51eb96a26654d4e7e1e51397b9adac81405625223"
+  },
+  "docs/api/pydantic_evals/otel.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927365+00:00",
+    "node_count": 0,
+    "sha256": "ee0a12feb7074d45c727d047bba57ad4c5cdc468ae599954db7301f4de8f1342"
+  },
+  "docs/api/pydantic_evals/reporting.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927374+00:00",
+    "node_count": 0,
+    "sha256": "70b578235494be9004e102c47409b4e58f6bb73430e9bc8d28cf9e5972bc3e68"
+  },
+  "docs/api/pydantic_graph/basenode.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927385+00:00",
+    "node_count": 0,
+    "sha256": "4c13e8fc0f28e276b3dbf18f595355c94f8111a99f5d6bb6344aac679f2e04c0"
+  },
+  "docs/api/pydantic_graph/decision.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927395+00:00",
+    "node_count": 0,
+    "sha256": "e9b2898a60ecad47c4b0d79faaccb73138450dc83732c92b9e1c7887f7379d28"
+  },
+  "docs/api/pydantic_graph/exceptions.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927405+00:00",
+    "node_count": 0,
+    "sha256": "6d85a651146e9bf59b61d0b3ab98ae3507d259508f592c4773d3b9e14e590f3a"
+  },
+  "docs/api/pydantic_graph/graph_builder.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927415+00:00",
+    "node_count": 0,
+    "sha256": "436cbde23589b0be12a809e720d37fdc72ddfb48af654202debbd66386b69d83"
+  },
+  "docs/api/pydantic_graph/join.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927425+00:00",
+    "node_count": 0,
+    "sha256": "01d10bbf4a80bfd6371fce9f76134b68484e9962c4a0ef1e11f04cd5538a3872"
+  },
+  "docs/api/pydantic_graph/node.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927435+00:00",
+    "node_count": 0,
+    "sha256": "ee1b14f779fbaa8fa26203d2d91ac64d6155a160be1dd5fe8d12955e4a8fea89"
+  },
+  "docs/api/pydantic_graph/step.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927444+00:00",
+    "node_count": 0,
+    "sha256": "34449dde1d379a575c335194a88ec91bbdef45ca58f32118977418643e379449"
+  },
+  "docs/api/result.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927455+00:00",
+    "node_count": 0,
+    "sha256": "037cd160be2c118b7dbef66cf9a9c3ced75d1953d344b416e012c4a7ce795580"
+  },
+  "docs/api/retries.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927464+00:00",
+    "node_count": 0,
+    "sha256": "0d4a51b8772deb469c86f642292a5606ec31ad043c4902a0c8643b8064bfda7c"
+  },
+  "docs/api/run.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927474+00:00",
+    "node_count": 0,
+    "sha256": "6f51cc3c00a6800a8ba2f6ff5251341211519e012f3a9032887b595da0918bbb"
+  },
+  "docs/api/settings.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927484+00:00",
+    "node_count": 0,
+    "sha256": "02728d28d13fcbae02c30ea34b8fbb0adb5050cbd266ff7efd74238f1de50e4e"
+  },
+  "docs/api/tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927494+00:00",
+    "node_count": 0,
+    "sha256": "3c9cdc6f2841eb344c909d19e806a18adc625a2a09be49bb5c95481db81ff26c"
+  },
+  "docs/api/toolsets.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927504+00:00",
+    "node_count": 0,
+    "sha256": "d188b8df85a816d69e2e70f6f45b05a6afb89c2b76c17083348c587832b90f8c"
+  },
+  "docs/api/ui/ag_ui.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927514+00:00",
+    "node_count": 0,
+    "sha256": "5806fdebe8e66fff2cdf072bd449374bfef08390b0843e5a1e837da45821fdb1"
+  },
+  "docs/api/ui/base.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927524+00:00",
+    "node_count": 0,
+    "sha256": "f4df7f4789397c05d21aa530fba8afab623b7958fab61c3873affaecda555d85"
+  },
+  "docs/api/ui/vercel_ai.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927535+00:00",
+    "node_count": 0,
+    "sha256": "783c123c767c6ec716d5674a18ab50d56a2d339d53e8900f99309f40e9f0f5b0"
+  },
+  "docs/api/usage.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927545+00:00",
+    "node_count": 0,
+    "sha256": "0d9bcb54051000cc93be32456ba308916e270c6ec3d7767b59fe060dbc5d9962"
+  },
+  "docs/capabilities.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927759+00:00",
+    "node_count": 72,
+    "sha256": "890cdeb7cf88530866fff3f670cacce3a238c94d8c6a3325a86d081354013b84"
+  },
+  "docs/changelog.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927782+00:00",
+    "node_count": 28,
+    "sha256": "32199b4c2cb8dbced2c51eea5a6e5a846d521e93826e41ff11ae8f435e2a6101"
+  },
+  "docs/cli.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927796+00:00",
+    "node_count": 5,
+    "sha256": "9eb95b87b4379620c759a425d97fd819f719d9c032d1d25ff88026c73f23b6f7"
+  },
+  "docs/coding-agent-skills.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927808+00:00",
+    "node_count": 1,
+    "sha256": "3bcf301823d4f70b0bbb0717c7fa3ce42ab3041e82100a352ec1cafbe672a5d7"
+  },
+  "docs/common-tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927836+00:00",
+    "node_count": 5,
+    "sha256": "45e03a9acdb32a5847e2761a08f6564cd00af08f8ee07adc0148e23842929f05"
+  },
+  "docs/contributing.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927866+00:00",
+    "node_count": 1,
+    "sha256": "c97dce2f81d8a01bc991267bb5de8fc911c273cd40b970208cabccd3b8f4b78b"
+  },
+  "docs/deferred-tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927902+00:00",
+    "node_count": 20,
+    "sha256": "0b30ddaf5db231ed356848d328e02f64673f83ee1af35a774a3e9d14214e597a"
+  },
+  "docs/dependencies.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927930+00:00",
+    "node_count": 13,
+    "sha256": "472a8b2df782138e0fd8827e601f7bb10041ccabec27b00bcefd021815e630ca"
+  },
+  "docs/direct.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927949+00:00",
+    "node_count": 7,
+    "sha256": "f55c67add0c1eabcbf4d4758fad6e6c809271d7a16a5dd28359634021ce26fb7"
+  },
+  "docs/durable_execution/airflow.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927963+00:00",
+    "node_count": 8,
+    "sha256": "d92f341711693800b7affde6bd403eade8d8932a817df28f19d2b94d73bad477"
+  },
+  "docs/durable_execution/dbos.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.927985+00:00",
+    "node_count": 7,
+    "sha256": "a527fe50598c85c3d8f997ff9c67719cce665dcc9b1e33bf990e6758aecefeca"
+  },
+  "docs/durable_execution/kitaru.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928000+00:00",
+    "node_count": 7,
+    "sha256": "4ab8087a6ebe13255934e5c22bed65c94aa316d25b954973d3428c5b946ed52e"
+  },
+  "docs/durable_execution/overview.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928011+00:00",
+    "node_count": 1,
+    "sha256": "0d7229d7fee6ae10debdacea1cc986f8ceca176607bbe04eef3b48a541681aea"
+  },
+  "docs/durable_execution/prefect.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928037+00:00",
+    "node_count": 7,
+    "sha256": "42ff79ab642876cd5497fc9f8e3f1795a70538663b6d9aac11c544f56685ee79"
+  },
+  "docs/durable_execution/restate.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928054+00:00",
+    "node_count": 4,
+    "sha256": "04d819784956a3e71c01237fbd64162f8eb8979e30d0ca03478b63a921fe51a8"
+  },
+  "docs/durable_execution/temporal.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928091+00:00",
+    "node_count": 13,
+    "sha256": "4434b5f02ebba97e303a2589597d205938861387020e293117b7eee31e2e0a76"
+  },
+  "docs/embeddings.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928139+00:00",
+    "node_count": 17,
+    "sha256": "9b4557aa94eeb2b69bb92b3164d9005dbcbdb5cd785b5a85789e83e2a8b28d5a"
+  },
+  "docs/evals.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928178+00:00",
+    "node_count": 10,
+    "sha256": "f3dabd7de311c79891796aa3c551a34e834c9aa3143785ca7cf4c7dc247cd02a"
+  },
+  "docs/evals/core-concepts.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928213+00:00",
+    "node_count": 25,
+    "sha256": "1c27e034bd8817b80819a2525256725396ec8cd7278c896db6ebb45de6d742a0"
+  },
+  "docs/evals/evaluators/built-in.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928233+00:00",
+    "node_count": 10,
+    "sha256": "0509bc50de1fca1153950e6fca15989f2a1bc599c93a3ac0ee95612612ea6177"
+  },
+  "docs/evals/evaluators/custom.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928268+00:00",
+    "node_count": 35,
+    "sha256": "3ece07a60f55101876cfeec86e34068a80cbd676fbf7d4794606f4c23f8ed41b"
+  },
+  "docs/evals/evaluators/framework-integrations.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928286+00:00",
+    "node_count": 6,
+    "sha256": "389f0fa4f147c9088b9aa91630f54f978dead7d94d0e02ddcc586c00dd6f388a"
+  },
+  "docs/evals/evaluators/llm-judge.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928315+00:00",
+    "node_count": 9,
+    "sha256": "e6dd70d7d62f041bace797aa6cd605dbea1452c45e8ed36987bce3507147ed14"
+  },
+  "docs/evals/evaluators/overview.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928350+00:00",
+    "node_count": 23,
+    "sha256": "1d67a11a8ce6bbc8471bb70ceb06fd18d49a757bfca88db92899af42499de3d3"
+  },
+  "docs/evals/evaluators/report-evaluators.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928403+00:00",
+    "node_count": 23,
+    "sha256": "9dbb804482ec1dfb0e77dcf0828472a983702a78463f2316d572575915407e82"
+  },
+  "docs/evals/evaluators/span-based.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928437+00:00",
+    "node_count": 11,
+    "sha256": "be82509f2147848bdcda23fc9e0a56f75f70e4aa8c6c87cdc4d3c770ecb877ad"
+  },
+  "docs/evals/examples/simple-validation.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928464+00:00",
+    "node_count": 5,
+    "sha256": "4e672052c2099ecf26e318aaa5022a50b66566400ccc87d32574a319de5c91e8"
+  },
+  "docs/evals/how-to/concurrency.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928480+00:00",
+    "node_count": 9,
+    "sha256": "5f7bea7fc21943e0ec872a106ca9dbf309649ec238ecec849f178bf63e1e8891"
+  },
+  "docs/evals/how-to/dataset-management.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928523+00:00",
+    "node_count": 13,
+    "sha256": "044dd3b6f1117c26ee5771fa89de7f9b2d949b9c9d1f9fe3c87881ff927d5683"
+  },
+  "docs/evals/how-to/dataset-serialization.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928553+00:00",
+    "node_count": 14,
+    "sha256": "f4b92bbc400a55f3de9f78e9e93f4ed49f57cab424dbf65bd522fb2674541dce"
+  },
+  "docs/evals/how-to/lifecycle.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928572+00:00",
+    "node_count": 13,
+    "sha256": "bb14ac1765cf2d491721861ebc446b40a01acb784f1bebd08e21cd7426b2ea95"
+  },
+  "docs/evals/how-to/logfire-integration.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928589+00:00",
+    "node_count": 8,
+    "sha256": "9f125b99d232b5378f02ecad006e06460cfe4543b6b7d49c8c84d07c3b903893"
+  },
+  "docs/evals/how-to/metrics-attributes.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928638+00:00",
+    "node_count": 35,
+    "sha256": "b3e97a4ca7a2b47dd2456176f3bc80d6cfd42a86ef0d772c584f568b9100ffa1"
+  },
+  "docs/evals/how-to/multi-run.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928656+00:00",
+    "node_count": 10,
+    "sha256": "e298cfbb7e9ca14437731fab10c5b7d0fc2a9fe6b29cf0f772c8f80c0eea60ce"
+  },
+  "docs/evals/how-to/retry-strategies.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928684+00:00",
+    "node_count": 21,
+    "sha256": "ed616671ffdc2214da9addca3c5f2be7a9967d119a8377307463e183969d5595"
+  },
+  "docs/evals/online-evaluation.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928767+00:00",
+    "node_count": 39,
+    "sha256": "ec1e0c15a73d4dc23cc83e89f30be9bef0d2c76248e14661dc95300ad97067e6"
+  },
+  "docs/evals/quick-start.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928786+00:00",
+    "node_count": 6,
+    "sha256": "9b4415af4d5d05fb48a8fd9579704d06884f5a21424eac6d149070e6f011ea60"
+  },
+  "docs/examples/ag-ui.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928800+00:00",
+    "node_count": 4,
+    "sha256": "ae416b85d97ab47dbedfdd891edfd909d0cc7b716848f37867cf330d78d59f86"
+  },
+  "docs/examples/bank-support.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928811+00:00",
+    "node_count": 1,
+    "sha256": "84acbffa6d16399d0084e8807807b5d00b97acaafe4f224e9e5a7f2d33c78a0b"
+  },
+  "docs/examples/chat-app.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928822+00:00",
+    "node_count": 1,
+    "sha256": "cddff78e8a09c024bb6c89527b20e123c0506f0a2f67f15e40d107b45ae668ea"
+  },
+  "docs/examples/data-analyst.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928836+00:00",
+    "node_count": 1,
+    "sha256": "8dfba6c2cb83df9f074f732ab2f6fce277aef220e567ca5ed342236adb44cdb5"
+  },
+  "docs/examples/flight-booking.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928846+00:00",
+    "node_count": 1,
+    "sha256": "b719e5ede6d6e158e7dfcc29c6410023400d66579ea89b003c36c5f0a5e86a1e"
+  },
+  "docs/examples/medical-agent-delegation.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928859+00:00",
+    "node_count": 7,
+    "sha256": "5e138e253f8b2979595ff68642bc7efc7435dd34f3a7404eca4659cbadb33409"
+  },
+  "docs/examples/pydantic-model.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928870+00:00",
+    "node_count": 1,
+    "sha256": "21931520af8f2b0d5288dbd6d91571fe9ece7d11abcabf05624f0038729ce531"
+  },
+  "docs/examples/question-graph.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928881+00:00",
+    "node_count": 1,
+    "sha256": "d1639336994d047d6e2e9080b82e864cd5402ae769cc2bb571a8ce66c22b875b"
+  },
+  "docs/examples/rag.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928893+00:00",
+    "node_count": 1,
+    "sha256": "89964516c0f2caecb86c449d299a2b077abfe6603e4cd9c4b1f049222ef144f1"
+  },
+  "docs/examples/setup.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928904+00:00",
+    "node_count": 1,
+    "sha256": "30a1b9ed64a6c62406e3ffb01bbc1dbfbe4af275e1bd6ddc535005c9e66a0ada"
+  },
+  "docs/examples/slack-lead-qualifier.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928923+00:00",
+    "node_count": 7,
+    "sha256": "5d21d8b0a1fd9b9dece9576f3a58f4cbec1523c51527e8384546be6be2946be4"
+  },
+  "docs/examples/sql-gen.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928935+00:00",
+    "node_count": 1,
+    "sha256": "b1fa7ac72cf912f37eafbdc7992c6a5f6f2fa22ddcd5cd4555618d352724ef86"
+  },
+  "docs/examples/stream-markdown.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928945+00:00",
+    "node_count": 1,
+    "sha256": "769787d53ea2c4ff7335f9925cbade922224822a2ead6b433b2e63fe6bcf7d5d"
+  },
+  "docs/examples/stream-whales.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928956+00:00",
+    "node_count": 1,
+    "sha256": "730236ae7166d0f248db6fde2b00f3547fa44300ad1a81475003216c3d125e81"
+  },
+  "docs/examples/weather-agent.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928970+00:00",
+    "node_count": 5,
+    "sha256": "b2fed99360fc262ce3476cb8551db193f249f10ee00dabed09fe8c2b6d46b22b"
+  },
+  "docs/extensibility.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.928987+00:00",
+    "node_count": 1,
+    "sha256": "68d81903cb00a88a8a97bd50315bf5adfb37977d34ba1e48703f1a3a11fca836"
+  },
+  "docs/gateway.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929018+00:00",
+    "node_count": 2,
+    "sha256": "c25d1a311611f7864d02960c7b9cb5c9fbfec0cac044c67c36c85743ad94830f"
+  },
+  "docs/graph.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929070+00:00",
+    "node_count": 28,
+    "sha256": "e91861c8d283f4da670f97174678c6156c46836a65b56bd97cbc47ced7905fab"
+  },
+  "docs/graph/builder/decisions.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929096+00:00",
+    "node_count": 30,
+    "sha256": "ca137d8e3180b123c170ce08b06d82e5cba4966aac94ce08bc6a5c8b2a958905"
+  },
+  "docs/graph/builder/index.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929119+00:00",
+    "node_count": 15,
+    "sha256": "76b604dd0d481f836e36d7e47674118e050309e2e390d9679e426af0039e2057"
+  },
+  "docs/graph/builder/joins.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929164+00:00",
+    "node_count": 35,
+    "sha256": "71c889fa1ec906712e9e9610d1bb59add543ef004b45f47357eba272c4a1c96b"
+  },
+  "docs/graph/builder/parallel.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929205+00:00",
+    "node_count": 27,
+    "sha256": "e4d18ac7976776f4e869e30e672e34bdba51944181b89685dd1ebbe23f8801cc"
+  },
+  "docs/graph/builder/steps.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929238+00:00",
+    "node_count": 31,
+    "sha256": "f163c1b1b75bd2a9da9faa7255acadf7a1a4ef7d3ba761165088bea5bbf9f406"
+  },
+  "docs/harness/code-mode.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929250+00:00",
+    "node_count": 3,
+    "sha256": "432986043b004fb87453c9c0ecd6db866ace4d0be48cf5392dbfb89d2b7ddc6d"
+  },
+  "docs/harness/overview.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929264+00:00",
+    "node_count": 1,
+    "sha256": "519397a62c733a0a3ec2784ce43b8a2431f57b344dc5efc8a8c6dc167cf740e7"
+  },
+  "docs/help.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929275+00:00",
+    "node_count": 0,
+    "sha256": "afee9d1dc17e8979cf4f6ad0186aa6b62ba04ce29d9bad13ae3b7bf87a09a7eb"
+  },
+  "docs/hooks.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929320+00:00",
+    "node_count": 14,
+    "sha256": "e49f34d7c0369e653ddbc2770f124f47c4c268d21383485cd02e0953e7c00052"
+  },
+  "docs/index.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929348+00:00",
+    "node_count": 7,
+    "sha256": "7ffe0bf5914da0969c2a6231de697d0e5a22db9ccb5773ef353649e94678a80b"
+  },
+  "docs/input.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929380+00:00",
+    "node_count": 16,
+    "sha256": "e24ef294a2673dad48903f2dd2e9d3976d4573797247da31c480e1dc86c80206"
+  },
+  "docs/install.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929401+00:00",
+    "node_count": 1,
+    "sha256": "6dd86edcb3ca8c180cd9f31abc35f08813bb5b7df640a76780c7eecd27b9b9c7"
+  },
+  "docs/logfire.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929432+00:00",
+    "node_count": 5,
+    "sha256": "c8d3e4fdc8ef6b02233a30e7ad6f962e7aa8bf0f570941c0bb162dbe97586336"
+  },
+  "docs/mcp/client.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929474+00:00",
+    "node_count": 18,
+    "sha256": "8623303948bd368c113b60a1c9e6f7bed7ee1212457742878e08f7096abe0ffa"
+  },
+  "docs/mcp/fastmcp-client.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929488+00:00",
+    "node_count": 3,
+    "sha256": "c508f884e41c348120637695f5e55838b6cb5c9685f259ed7ffbcb8075b70ab7"
+  },
+  "docs/mcp/overview.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929500+00:00",
+    "node_count": 4,
+    "sha256": "697013aec055004ebbdb084251da93292bcbb5fcdf101c9ed93d11ff95fe889b"
+  },
+  "docs/mcp/server.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929513+00:00",
+    "node_count": 5,
+    "sha256": "7bb93f90feb0774b67e23501308172fbad958cefd3d9e53b461afd03a23054bb"
+  },
+  "docs/message-history.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929557+00:00",
+    "node_count": 20,
+    "sha256": "285c794abb2c790daf6dda7b05b8ba67910cd96a6a30f3a24f51330cdfb3b84b"
+  },
+  "docs/models/anthropic.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929614+00:00",
+    "node_count": 11,
+    "sha256": "04128ee03ce2869755b69eaa158a1e9738345f8f14c55e0562fb5783aabac26b"
+  },
+  "docs/models/bedrock.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929653+00:00",
+    "node_count": 9,
+    "sha256": "58e531e312a05b0207dca0c3ec5529e8ff9a9070fe55d93356bd86c38f581397"
+  },
+  "docs/models/cerebras.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929664+00:00",
+    "node_count": 4,
+    "sha256": "f08b0c975a09a330c9311124a4b66cb5c4699f3dbf66eb439d045f7577ea9b29"
+  },
+  "docs/models/cohere.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929676+00:00",
+    "node_count": 4,
+    "sha256": "0626afb4195ebf64ad7e6162c8e15b62535c328ee9762fc5ffb2b83b9432f609"
+  },
+  "docs/models/google.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929708+00:00",
+    "node_count": 1,
+    "sha256": "b15a5c01ef64556dfe34a843d09f5ea49ea7f78bd5e1280089d586d0afa7c515"
+  },
+  "docs/models/groq.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929720+00:00",
+    "node_count": 4,
+    "sha256": "78453bd05375bb8e8578c96d7ff2e8589f38d073d057670d1341c9938d82384f"
+  },
+  "docs/models/huggingface.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929735+00:00",
+    "node_count": 5,
+    "sha256": "c64ac9c331edb2d81e442d5fa5d30b67cef12a85014550e063b589919a4d2a94"
+  },
+  "docs/models/mistral.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929747+00:00",
+    "node_count": 3,
+    "sha256": "301703f52f38baa27c21fa8384873dcf5ddf2b61eab5295fc97d55f0b7720d95"
+  },
+  "docs/models/ollama.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929763+00:00",
+    "node_count": 7,
+    "sha256": "411c16f61744eec8ab5b21a41950e0d1daa87138e26ae381e745798ee5338c8b"
+  },
+  "docs/models/openai.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929829+00:00",
+    "node_count": 9,
+    "sha256": "bba4e64d43d218a11f213d1b12d2e8e572656babbf85bb51ead2d3b92b56096d"
+  },
+  "docs/models/openrouter.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929859+00:00",
+    "node_count": 7,
+    "sha256": "2037e1a2ec20c008a0d269e73f4b2e061ee2c2a4c36cae7aa01a534ea1460e40"
+  },
+  "docs/models/outlines.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929877+00:00",
+    "node_count": 4,
+    "sha256": "7056432836a5bcd3c57d5c62591267e459d9755bdd8c89069bb4d54c7150e2af"
+  },
+  "docs/models/overview.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929924+00:00",
+    "node_count": 18,
+    "sha256": "3ed6ce0e0c19e6545f8f68635186b4871af935f32a7ea2a93c5fa79790c06f34"
+  },
+  "docs/models/xai.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929946+00:00",
+    "node_count": 14,
+    "sha256": "a56700b1a395a1d59a2ba97be9bf2014007a88014428c7d600cb6a59f3369fb3"
+  },
+  "docs/multi-agent-applications.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.929986+00:00",
+    "node_count": 12,
+    "sha256": "f0503c0ef74056f7ad1dc34b9fce2383dbdb3a5fba43b707a4e9f2d8489ab211"
+  },
+  "docs/native-tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930070+00:00",
+    "node_count": 22,
+    "sha256": "8b5c3f350b4fdb95fc34b997ce54e5a469e5d23305599ac782b89d09baf03f27"
+  },
+  "docs/output.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930177+00:00",
+    "node_count": 26,
+    "sha256": "f3ab38be1dac892036df519e0115e5f4e4fbaa0ad4a831bd0d9437a7f009e9c0"
+  },
+  "docs/retries.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930198+00:00",
+    "node_count": 9,
+    "sha256": "a606706c459bfedc02a84f522e8154c085f599757a0de65f9fb742c907b0726c"
+  },
+  "docs/testing.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930216+00:00",
+    "node_count": 14,
+    "sha256": "5cd7f7346cdfd9dd4cc1e8779d36da1037658a96b28c773dfc544e1e257cfca4"
+  },
+  "docs/thinking.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930253+00:00",
+    "node_count": 9,
+    "sha256": "fd9dce01c27b06304f4550a4ec417e569cdfdbf493b89ef61b26f6cc3a439ac3"
+  },
+  "docs/third-party-tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930271+00:00",
+    "node_count": 6,
+    "sha256": "2d0a7f43476022ade18c01cbeabb3ca42d8e86008355e3c736efd924c81db637"
+  },
+  "docs/tools-advanced.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930349+00:00",
+    "node_count": 30,
+    "sha256": "84b7b557278f93bb0388f7188d747c2b079167e3cd2568b5f32a567e5e84cdf3"
+  },
+  "docs/tools.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930388+00:00",
+    "node_count": 6,
+    "sha256": "35afd405a3e7a4992e2914bf54492a565e027e3f723c66f32a21424cdd60db0e"
+  },
+  "docs/toolsets.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930483+00:00",
+    "node_count": 32,
+    "sha256": "652eb3be4ca36b7abae941f2232c04ae6b64d424242a2ef0d618f40fd991b29b"
+  },
+  "docs/troubleshooting.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930495+00:00",
+    "node_count": 2,
+    "sha256": "3a5fed06780b7324c63e0420d69f821b4c8288de8ef6f7cef0fed7513a800cf8"
+  },
+  "docs/ui/ag-ui.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930545+00:00",
+    "node_count": 20,
+    "sha256": "97d788eec1d146012a640b1c94e2379c802eeddae488580197aab3d32a1ca199"
+  },
+  "docs/ui/overview.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930572+00:00",
+    "node_count": 14,
+    "sha256": "0f09e494e697506f945d5ace4382d44210bb67a55fcb5f7f031ecc22a726e4e1"
+  },
+  "docs/ui/vercel-ai.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930598+00:00",
+    "node_count": 21,
+    "sha256": "bf9347027088d329cf6e39813d3b8a2339ea219b1de0c6d8dd38f50f9f6a777d"
+  },
+  "docs/version-policy.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930610+00:00",
+    "node_count": 1,
+    "sha256": "06e93f48d0a21349cb11a6d45965d1ffb53b5a024f78213099a9fa9bfe6ce723"
+  },
+  "docs/web.md": {
+    "edge_count": 0,
+    "last_extracted": "2026-06-23T11:12:47.930623+00:00",
+    "node_count": 5,
+    "sha256": "dffdf91be2dd70d8da6d023ab8b025d48f1e89288179df26653831042c5b08db"
+  }
+}

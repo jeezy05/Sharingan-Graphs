@@ -1,0 +1,28 @@
+{
+  "id": "pydantic-ai",
+  "name": "PydanticAI",
+  "category": "ai",
+  "language": "python",
+  "repo_url": "https://github.com/pydantic/pydantic-ai",
+  "docs_url": "https://ai.pydantic.dev",
+  "npm_package": null,
+  "pypi_package": "pydantic-ai",
+  "latest_version": "0.0.12",
+  "tracked_versions": [
+    "0.0.12"
+  ],
+  "tags": [
+    "ai",
+    "python",
+    "pydantic",
+    "llm"
+  ],
+  "node_type": "library",
+  "docs_config": {
+    "type": "github_markdown",
+    "repo": "pydantic/pydantic-ai",
+    "branch": "main",
+    "docs_path": "docs",
+    "extra_paths": []
+  }
+}
