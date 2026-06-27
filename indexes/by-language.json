@@ -1,0 +1,20 @@
+{
+  "python": [
+    "awkward",
+    "equinox",
+    "fastapi",
+    "ibis",
+    "kfr",
+    "lonboard",
+    "marimo",
+    "narwhals",
+    "pydantic-ai",
+    "pymc",
+    "scanpy",
+    "warp",
+    "zarr"
+  ],
+  "typescript": [
+    "nextjs"
+  ]
+}

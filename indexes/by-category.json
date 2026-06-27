@@ -1,0 +1,40 @@
+{
+  "ai": [
+    "pydantic-ai"
+  ],
+  "array-computing": [
+    "awkward"
+  ],
+  "audio-signal": [
+    "kfr"
+  ],
+  "backend": [
+    "fastapi"
+  ],
+  "bioinformatics": [
+    "scanpy"
+  ],
+  "geospatial": [
+    "lonboard"
+  ],
+  "high-performance-compute": [
+    "warp"
+  ],
+  "jax-ecosystem": [
+    "equinox"
+  ],
+  "meta-framework": [
+    "nextjs"
+  ],
+  "modern-data-stack": [
+    "ibis",
+    "marimo",
+    "narwhals"
+  ],
+  "probabilistic": [
+    "pymc"
+  ],
+  "scientific-computing": [
+    "zarr"
+  ]
+}
